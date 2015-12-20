@@ -18,7 +18,7 @@
 ### 張貼文章
 
 ```
-$ curl -X POST http://localhost:3000/1/post?title=hello&message=world
+$ curl -X POST "http://localhost:3000/1/post?title=hello&message=world"
 ```
 
 
