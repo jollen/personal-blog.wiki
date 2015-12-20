@@ -15,10 +15,16 @@
 
 ## API Desc
 
-### List all posts
+### List posts
 
 ```
 GET /1/post
+```
+
+### Create a post
+
+```
+POST /1/post
 ```
 
 ## Test Cases
