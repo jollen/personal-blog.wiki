@@ -17,6 +17,8 @@
 
 ### List posts
 
+新增*文章*。
+
 ```
 GET /1/post
 ```
