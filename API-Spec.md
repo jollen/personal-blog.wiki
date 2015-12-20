@@ -13,6 +13,14 @@
 | PUT | v1.0 | /1/post/:subject/unpublish | Public/Login | 將文章下線 | update({ subject: url})
 | DELETE | v1.0 | /1/post/:id | Admin | 刪除指定文章 | findByIdAndRemove(_id)
 
+## API Desc
+
+### List all posts
+
+```
+GET /1/post
+```
+
 ## Test Cases
 
 ### 張貼文章
@@ -20,5 +28,4 @@
 ```
 $ curl -X POST "http://localhost:3000/1/post?title=hello&message=world"
 ```
-
 
